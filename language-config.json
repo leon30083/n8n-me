@@ -1,0 +1,16 @@
+{
+  "supportedLanguages": [
+    {
+      "code": "en",
+      "name": "English",
+      "flag": "🇺🇸"
+    },
+    {
+      "code": "zh-CN",
+      "name": "简体中文",
+      "flag": "🇨🇳"
+    }
+  ],
+  "defaultLanguage": "zh-CN",
+  "fallbackLanguage": "en"
+}
